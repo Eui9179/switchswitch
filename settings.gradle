@@ -1,7 +1,6 @@
 rootProject.name = 'switchswitch'
 include 'eureka-server'
 include 'api-gateway'
-include 'config-server'
 include 'member-service'
 include 'crawling-service'
 include 'chip-service'

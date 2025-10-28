@@ -1,4 +1,4 @@
-package com.rljj.memberservice.global.config.security;
+package com.rljj.memberservice.global.config.security.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

@@ -1,4 +1,4 @@
-package com.rljj.memberservice.domain.auth.dto;
+package com.rljj.memberservice.domain.member.controller.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
@@ -10,12 +10,16 @@ import lombok.*;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
-public class LoginRequest {
-    @Email
+public class SignupRequest {
     @NotBlank
+    @Email
     private String email;
 
     @NotBlank
     @Size(min = 8, max = 20)
     private String password;
+
+    @NotBlank
+    @Size(min = 2, max = 20)
+    private String nickname;
 }

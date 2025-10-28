@@ -1,10 +1,10 @@
-package com.rljj.memberservice.global.config.security;
+package com.rljj.memberservice.global.config.security.filter;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.rljj.memberservice.domain.member.controller.dto.LoginRequest;
+import com.rljj.memberservice.domain.member.service.AuthService;
 import com.rljj.switchswitchcommon.jwt.JwtProvider;
 import com.rljj.switchswitchcommon.jwt.JwtSet;
-import com.rljj.memberservice.domain.auth.dto.LoginRequest;
-import com.rljj.memberservice.domain.auth.service.AuthService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

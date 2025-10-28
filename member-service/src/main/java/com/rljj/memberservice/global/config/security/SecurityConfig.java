@@ -1,9 +1,9 @@
 package com.rljj.memberservice.global.config.security;
 
+import com.rljj.memberservice.domain.member.service.AuthService;
+import com.rljj.memberservice.global.config.security.filter.LoginAuthenticationFilter;
 import com.rljj.switchswitchcommon.jwt.JwtAuthenticationFilter;
 import com.rljj.switchswitchcommon.jwt.JwtProvider;
-import com.rljj.memberservice.domain.auth.service.AuthLogoutHandler;
-import com.rljj.memberservice.domain.auth.service.AuthService;
 import com.rljj.memberservice.domain.member.service.MemberService;
 import jakarta.servlet.http.HttpSession;
 import lombok.RequiredArgsConstructor;
@@ -18,13 +18,14 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+import org.springframework.security.web.authentication.logout.LogoutHandler;
 
 @RequiredArgsConstructor
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
 
-    private final AuthLogoutHandler logoutHandler;
+    private final LogoutHandler logoutHandler;
     private final JwtProvider jwtProvider;
     private final AuthService authService;
     private final MemberService memberService;

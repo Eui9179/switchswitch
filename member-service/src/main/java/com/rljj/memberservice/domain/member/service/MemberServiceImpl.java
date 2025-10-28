@@ -1,9 +1,9 @@
 package com.rljj.memberservice.domain.member.service;
 
+import com.rljj.memberservice.domain.member.controller.dto.SignupRequest;
+import com.rljj.memberservice.domain.member.repository.MemberRepository;
 import com.rljj.switchswitchcommon.exception.NotFoundException;
 import com.rljj.switchswitchentity.member.Member;
-import com.rljj.memberservice.domain.auth.dto.SignupRequest;
-import com.rljj.memberservice.domain.member.repository.MemberRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;

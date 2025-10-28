@@ -1,7 +1,7 @@
-package com.rljj.memberservice.domain.auth.controller;
+package com.rljj.memberservice.domain.member.controller;
 
-import com.rljj.memberservice.domain.auth.dto.SignupRequest;
-import com.rljj.memberservice.domain.auth.service.AuthService;
+import com.rljj.memberservice.domain.member.controller.dto.SignupRequest;
+import com.rljj.memberservice.domain.member.service.AuthService;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

@@ -1,6 +1,6 @@
-package com.rljj.memberservice.domain.auth.service;
+package com.rljj.memberservice.domain.member.service;
 
-import com.rljj.memberservice.domain.auth.dto.SignupRequest;
+import com.rljj.memberservice.domain.member.controller.dto.SignupRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 public interface AuthService {

@@ -1,9 +1,9 @@
-package com.rljj.memberservice.domain.auth.service;
+package com.rljj.memberservice.global.config.security.handler;
 
+import com.rljj.memberservice.domain.member.service.MemberService;
 import com.rljj.switchswitchcommon.jwt.JwtProvider;
 import com.rljj.switchswitchcommon.jwt.JwtRedisService;
 import com.rljj.switchswitchentity.member.Member;
-import com.rljj.memberservice.domain.member.service.MemberService;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.RequiredArgsConstructor;

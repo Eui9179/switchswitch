@@ -1,11 +1,10 @@
-package com.rljj.memberservice.domain.auth.service;
+package com.rljj.memberservice.domain.member.service;
 
+import com.rljj.memberservice.domain.member.controller.dto.SignupRequest;
 import com.rljj.switchswitchcommon.exception.DuplicatedException;
 import com.rljj.switchswitchcommon.jwt.JwtProvider;
 import com.rljj.switchswitchcommon.jwt.JwtRedisService;
 import com.rljj.switchswitchentity.member.Member;
-import com.rljj.memberservice.domain.auth.dto.SignupRequest;
-import com.rljj.memberservice.domain.member.service.MemberService;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -56,5 +55,4 @@ public class AuthServiceImpl implements AuthService {
     public void updateRefreshToken(Long memberId, String refreshToken) {
         jwtRedisService.saveRefreshToken(memberId, refreshToken);
     }
-
 }
