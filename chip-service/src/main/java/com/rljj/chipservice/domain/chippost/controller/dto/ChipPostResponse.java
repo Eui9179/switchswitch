@@ -1,6 +1,6 @@
-package com.rljj.chipservice.domain.chippost.dto;
+package com.rljj.chipservice.domain.chippost.controller.dto;
 
-import com.rljj.chipservice.domain.chipinfo.dto.ChipInfoResponse;
+import com.rljj.chipservice.domain.chipinfo.controller.dto.ChipInfoResponse;
 import com.rljj.switchswitchentity.chip.chippost.ChipPost;
 import com.rljj.switchswitchentity.member.dto.MemberDto;
 import lombok.AllArgsConstructor;

@@ -1,4 +1,4 @@
-package com.rljj.chipservice.domain.chippost.dto;
+package com.rljj.chipservice.domain.chippost.controller.dto;
 
 import com.rljj.switchswitchentity.chip.chippost.ChipPostStatus;
 import jakarta.validation.constraints.NotBlank;

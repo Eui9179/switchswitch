@@ -1,7 +1,7 @@
 package com.rljj.chipservice.domain.chippost.controller;
 
-import com.rljj.chipservice.domain.chippost.dto.ChipPostRequest;
-import com.rljj.chipservice.domain.chippost.dto.ChipPostResponse;
+import com.rljj.chipservice.domain.chippost.controller.dto.ChipPostRequest;
+import com.rljj.chipservice.domain.chippost.controller.dto.ChipPostResponse;
 import com.rljj.chipservice.domain.chippost.service.ChipPostService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

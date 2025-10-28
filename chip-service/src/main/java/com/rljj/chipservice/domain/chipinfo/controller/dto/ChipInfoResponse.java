@@ -1,4 +1,4 @@
-package com.rljj.chipservice.domain.chipinfo.dto;
+package com.rljj.chipservice.domain.chipinfo.controller.dto;
 
 import com.rljj.switchswitchentity.chip.chipinfo.ChipInfo;
 import com.rljj.switchswitchentity.chip.chipinfo.ConsoleModel;

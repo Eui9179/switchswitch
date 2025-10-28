@@ -1,7 +1,7 @@
 package com.rljj.chipservice.domain.chippost.service;
 
-import com.rljj.chipservice.domain.chippost.dto.ChipPostRequest;
-import com.rljj.chipservice.domain.chippost.dto.ChipPostResponse;
+import com.rljj.chipservice.domain.chippost.controller.dto.ChipPostRequest;
+import com.rljj.chipservice.domain.chippost.controller.dto.ChipPostResponse;
 import com.rljj.chipservice.domain.chippost.repository.ChipPostRepository;
 import com.rljj.switchswitchcommon.exception.ForbiddenException;
 import com.rljj.switchswitchcommon.exception.NotFoundException;

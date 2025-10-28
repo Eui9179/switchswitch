@@ -1,8 +1,8 @@
 package com.rljj.chipservice.domain.chipexchange.service;
 
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeCreateRequest;
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeResponse;
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeStatusUpdateRequest;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeCreateRequest;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeResponse;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeStatusUpdateRequest;
 import com.rljj.chipservice.domain.chipexchange.repository.ChipExchangeRepository;
 import com.rljj.switchswitchcommon.exception.NotFoundException;
 import com.rljj.switchswitchentity.chip.chipexchange.ChipExchange;
@@ -13,7 +13,6 @@ import com.rljj.switchswitchentity.member.Member;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
-import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

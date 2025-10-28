@@ -1,6 +1,6 @@
 package com.rljj.chipservice.domain.chipinfo.controller;
 
-import com.rljj.chipservice.domain.chipinfo.dto.ChipInfoResponse;
+import com.rljj.chipservice.domain.chipinfo.controller.dto.ChipInfoResponse;
 import com.rljj.chipservice.domain.chipinfo.service.ChipInfoService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;

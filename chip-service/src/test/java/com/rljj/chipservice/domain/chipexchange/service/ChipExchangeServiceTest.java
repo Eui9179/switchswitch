@@ -1,9 +1,9 @@
 package com.rljj.chipservice.domain.chipexchange.service;
 
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeCreateRequest;
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeResponse;
-import com.rljj.chipservice.domain.chippost.dto.ChipPostRequest;
-import com.rljj.chipservice.domain.chippost.dto.ChipPostResponse;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeCreateRequest;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeResponse;
+import com.rljj.chipservice.domain.chippost.controller.dto.ChipPostRequest;
+import com.rljj.chipservice.domain.chippost.controller.dto.ChipPostResponse;
 import com.rljj.chipservice.domain.chippost.service.ChipPostService;
 import com.rljj.switchswitchentity.chip.chipexchange.ChipExchangeStatus;
 import com.rljj.switchswitchentity.chip.chippost.ChipPostStatus;

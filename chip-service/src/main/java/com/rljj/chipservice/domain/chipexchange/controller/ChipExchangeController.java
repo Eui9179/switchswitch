@@ -1,8 +1,8 @@
 package com.rljj.chipservice.domain.chipexchange.controller;
 
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeCreateRequest;
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeResponse;
-import com.rljj.chipservice.domain.chipexchange.dto.ChipExchangeStatusUpdateRequest;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeCreateRequest;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeResponse;
+import com.rljj.chipservice.domain.chipexchange.controller.dto.ChipExchangeStatusUpdateRequest;
 import com.rljj.chipservice.domain.chipexchange.service.ChipExchangeService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;

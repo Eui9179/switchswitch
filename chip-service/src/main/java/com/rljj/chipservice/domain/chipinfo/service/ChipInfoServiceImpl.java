@@ -1,6 +1,6 @@
 package com.rljj.chipservice.domain.chipinfo.service;
 
-import com.rljj.chipservice.domain.chipinfo.dto.ChipInfoResponse;
+import com.rljj.chipservice.domain.chipinfo.controller.dto.ChipInfoResponse;
 import com.rljj.chipservice.domain.chipinfo.repository.ChipInfoRepository;
 import com.rljj.switchswitchcommon.exception.NotFoundException;
 import com.rljj.switchswitchentity.chip.chipinfo.ChipInfo;
